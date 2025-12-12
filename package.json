@@ -1,0 +1,19 @@
+{
+  "name": "biblestudy-ai-bot",
+  "version": "2.7.0",
+  "description": "AI Bible Study Bot with 10 Distinct Agent Personas",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "prestart": "ls -la"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.6.0",
+    "@google/genai": "*",
+    "pino": "^8.0.0",
+    "qrcode-terminal": "^0.12.0",
+    "node-cron": "^3.0.0",
+    "express": "^4.18.2"
+  }
+}
